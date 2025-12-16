@@ -96,6 +96,7 @@ export const mockTasks: Task[] = [
 
 const mockNetworkDelay = (ms = 500) => new Promise(resolve => setTimeout(resolve, ms));
 const generateId = () => `task_${Math.floor(Math.random() * 10000) + 200}`;
+
 export const mockFetchTasks = async (): Promise<Task[]> => {
   await mockNetworkDelay();
   return mockTasks;
